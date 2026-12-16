@@ -3,5 +3,6 @@ plugins {
 }
 
 arcade {
+    // Fully-qualified domain name of the driver class.
     className = "Kodee"
 }

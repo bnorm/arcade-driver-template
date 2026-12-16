@@ -11,6 +11,9 @@ import dev.bnorm.arcade.rally.getTurn
  * Our driver! Kodee!
  *
  * This object implements the logic used to control our car during a race.
+ *
+ * NOTE! If you change the name or package of the driver,
+ * make sure to update the `builde.gradle.kts` property as well.
  */
 object Kodee : Driver() {
     private lateinit var track: Track
