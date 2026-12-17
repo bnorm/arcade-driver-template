@@ -4,7 +4,7 @@ Welcome to the [Arcade](https://github.com/bnorm/kodees-arcade) driver template!
 
 ## Getting Started
 
-Take a look at [GETTING_STARTED.me](arcade/GETTING_STARTED.md).
+Take a look at [GETTING_STARTED.me](https://github.com/bnorm/kodees-arcade/blob/main/GETTING_STARTED.md).
 It contains information on running the application and creating a driver.
 
 ## Setup
